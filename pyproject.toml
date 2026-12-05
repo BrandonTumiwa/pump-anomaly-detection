@@ -5,12 +5,10 @@ requires-python = ">=3.12,<3.13"
 dependencies = [
     "fastapi",
     "joblib",
-    "librosa==0.11.0",
     "numpy>=2,<3",
     "python-multipart",
     "scikit-learn==1.9.1",
     "scipy",
-    "torch @ https://download-r2.pytorch.org/whl/cpu/torch-2.11.0%2Bcpu-cp312-cp312-manylinux_2_28_x86_64.whl",
 ]
 
 [tool.vercel]

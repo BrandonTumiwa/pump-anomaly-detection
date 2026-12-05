@@ -9,11 +9,11 @@ from typing import Annotated, Literal
 from fastapi import FastAPI, File, Form, HTTPException, Request, UploadFile
 from fastapi.staticfiles import StaticFiles
 
-from pump_inference import PumpPredictor
+from pump_inference_numpy import PumpPredictor
 
 
 ROOT = Path(__file__).resolve().parent
-BUNDLE = ROOT / "data" / "processed" / "pump_models_notch0002.joblib"
+BUNDLE = ROOT / "data" / "processed" / "pump_models_vercel.joblib"
 BUILD_DIR = ROOT / "frontend" / "dist"
 MAX_WAV_BYTES = 1_048_576
 predict_lock = Lock()
